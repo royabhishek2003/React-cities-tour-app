@@ -3,7 +3,6 @@ import data from './data';
 import Tours from './components/Tours';
 import React, { useState } from 'react';
 import { useEffect } from 'react';
-import Window from './components/Window';
 
 function App() {
   const [tours, setTours] = useState(data);
@@ -30,42 +29,9 @@ function App() {
     );
   }
 
-  // // Use Effect 
-  //   const[text, setText]= useState('');
-  //   function clickHandler(event){
-  //     setText(event.target.value);
-  //     console.log(text);
-  //   }
-  //   // Variation -1 every Render 
-  //   // useEffect(()=>{
-  //   //   console.log("Rendering of App is Done!");
-  //   // });
-
-  //   // variation- 2 First Render 
-  //   // useEffect(()=>{
-  //   //   console.log("Rendering of App is Done!");
-  //   // },[]) ;
-
-  //   // variation -3 on every time when value of dependency is changed 
-  //   // useEffect(()=>{
-  //   //    console.log("Value change is observed");
-  //   // },[text]);
-
-
-  //   // variation -4 
-  //   useEffect(()=>{
-  //     console.log("listner Added! ");
-
-  //     return ()=>{
-  //     // add event listner
-  //       console.log("Listner removed");
-  //     }
-  //   },[text]);
-  //     // if any canges done on text so before react runs the new state it removes the prevoius state first because 
-  //     // because of that we are not having multiple listners 
   return (
 
-    
+
     // <div className="min-h-screen flex items-center justify-center bg-yellow-50 p-4">
     //   <input type="text" onChange={clickHandler} />
     // </div>
